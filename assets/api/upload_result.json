@@ -1,0 +1,5 @@
+{
+  "success": true,
+  "message": "File berhasil diproses secara lokal.",
+  "fileUrl": "local_storage/simulated_file.jpg"
+}
